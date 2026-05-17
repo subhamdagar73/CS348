@@ -1,0 +1,136 @@
+Line 9    <KEYWORD, break>
+Line 10   <KEYWORD, default>
+Line 11   <KEYWORD, return>
+Line 12   <KEYWORD, void>
+Line 13   <KEYWORD, case>
+Line 14   <KEYWORD, float>
+Line 15   <KEYWORD, short>
+Line 16   <KEYWORD, double>
+Line 17   <KEYWORD, char>
+Line 18   <KEYWORD, for>
+Line 19   <KEYWORD, signed>
+Line 20   <KEYWORD, while>
+Line 21   <KEYWORD, else>
+Line 22   <KEYWORD, unsigned>
+Line 23   <KEYWORD, long>
+Line 24   <KEYWORD, Bool>
+Line 25   <KEYWORD, continue>
+Line 26   <KEYWORD, if>
+Line 27   <KEYWORD, static>
+Line 28   <KEYWORD, do>
+Line 29   <KEYWORD, int>
+Line 30   <KEYWORD, _Bool>
+Line 34   <IDENTIFIER, x>
+Line 36   <IDENTIFIER, myVar>
+Line 38   <IDENTIFIER, abc123>
+Line 40   <IDENTIFIER, FooBar>
+Line 42   <IDENTIFIER, Z>
+Line 44   <IDENTIFIER, a>
+Line 46   <IDENTIFIER, integer>
+Line 47   <IDENTIFIER, floatValue>
+Line 48   <IDENTIFIER, charBuffer>
+Line 49   <IDENTIFIER, returnCode>
+Line 50   <IDENTIFIER, voidPtr>
+Line 51   <IDENTIFIER, ifFlag>
+Line 52   <IDENTIFIER, forLoop>
+Line 53   <IDENTIFIER, whileFlag>
+Line 57   <INT_CONST, 1>
+Line 58   <INT_CONST, 9>
+Line 60   <INT_CONST, 42>
+Line 61   <INT_CONST, 100>
+Line 62   <INT_CONST, 1234567890>
+Line 67   <FLOAT_CONST, 3.14>
+Line 68   <FLOAT_CONST, 0.5>
+Line 69   <FLOAT_CONST, 10.0>
+Line 71   <FLOAT_CONST, .5>
+Line 72   <FLOAT_CONST, .001>
+Line 73   <FLOAT_CONST, .999>
+Line 75   <FLOAT_CONST, 1.>
+Line 76   <FLOAT_CONST, 42.>
+Line 77   <FLOAT_CONST, 0.>
+Line 79   <FLOAT_CONST, 123.456>
+Line 83   <CHAR_CONST, 'a'>
+Line 84   <CHAR_CONST, 'Z'>
+Line 85   <CHAR_CONST, '0'>
+Line 86   <CHAR_CONST, '!'>
+Line 88   <CHAR_CONST, ' '>
+Line 90   <CHAR_CONST, '\''>
+Line 91   <CHAR_CONST, '\"'>
+Line 92   <CHAR_CONST, '\?'>
+Line 93   <CHAR_CONST, '\\'>
+Line 94   <CHAR_CONST, '\a'>
+Line 95   <CHAR_CONST, '\b'>
+Line 96   <CHAR_CONST, '\f'>
+Line 97   <CHAR_CONST, '\n'>
+Line 98   <CHAR_CONST, '\r'>
+Line 99   <CHAR_CONST, '\t'>
+Line 100  <CHAR_CONST, '\v'>
+Line 104  <STRING_LITERAL, "">
+Line 106  <STRING_LITERAL, "hello">
+Line 108  <STRING_LITERAL, "hello world">
+Line 110  <STRING_LITERAL, "tab:\there newline:\n quote:\" backslash:\\ alert:\a">
+Line 111  <STRING_LITERAL, "backspace:\b formfeed:\f carriage:\r vtab:\v question:\?">
+Line 113  <STRING_LITERAL, "it's fine">
+Line 116  <PUNCTUATOR, ...>
+Line 117  <PUNCTUATOR, ->>
+Line 118  <PUNCTUATOR, ++>
+Line 119  <PUNCTUATOR, -->
+Line 120  <PUNCTUATOR, <<=>
+Line 121  <PUNCTUATOR, >>=>
+Line 122  <PUNCTUATOR, <<>
+Line 123  <PUNCTUATOR, >>>
+Line 124  <PUNCTUATOR, <=>
+Line 125  <PUNCTUATOR, >=>
+Line 126  <PUNCTUATOR, ==>
+Line 127  <PUNCTUATOR, !=>
+Line 128  <PUNCTUATOR, &&>
+Line 129  <PUNCTUATOR, ||>
+Line 130  <PUNCTUATOR, *=>
+Line 131  <PUNCTUATOR, /=>
+Line 132  <PUNCTUATOR, %=>
+Line 133  <PUNCTUATOR, +=>
+Line 134  <PUNCTUATOR, -=>
+Line 135  <PUNCTUATOR, &=>
+Line 136  <PUNCTUATOR, ^=>
+Line 137  <PUNCTUATOR, |=>
+Line 140  <PUNCTUATOR, [>
+Line 141  <PUNCTUATOR, ]>
+Line 142  <PUNCTUATOR, (>
+Line 143  <PUNCTUATOR, )>
+Line 144  <PUNCTUATOR, {>
+Line 145  <PUNCTUATOR, }>
+Line 146  <PUNCTUATOR, .>
+Line 147  <PUNCTUATOR, &>
+Line 148  <PUNCTUATOR, *>
+Line 149  <PUNCTUATOR, +>
+Line 150  <PUNCTUATOR, ->
+Line 151  <PUNCTUATOR, ~>
+Line 152  <PUNCTUATOR, !>
+Line 153  <PUNCTUATOR, />
+Line 154  <PUNCTUATOR, %>
+Line 155  <PUNCTUATOR, <>
+Line 156  <PUNCTUATOR, >>
+Line 157  <PUNCTUATOR, ^>
+Line 158  <PUNCTUATOR, |>
+Line 159  <PUNCTUATOR, ?>
+Line 160  <PUNCTUATOR, :>
+Line 161  <PUNCTUATOR, ;>
+Line 162  <PUNCTUATOR, =>
+Line 163  <PUNCTUATOR, ,>
+Line 164  <PUNCTUATOR, #>
+Line 176  <IDENTIFIER, validToken>
+Line 188  <ERROR, invalid integer constant (grammar expects nonzero start) [0]>
+Line 192  <ERROR, invalid identifier (cannot start with digit) [1abc]>
+Line 193  <ERROR, invalid identifier (cannot start with digit) [2x]>
+Line 194  <ERROR, invalid identifier (cannot start with digit) [99foo]>
+Line 195  <ERROR, invalid identifier (cannot start with digit) [0z]>
+Line 196  <ERROR, invalid identifier (cannot start with digit) [123bar456]>
+Line 200  <ERROR, unterminated string literal ["unterminated string
+]>
+Line 204  <ERROR, unterminated character constant ['unterminated char
+]>
+Line 209  <ERROR, unrecognized token [_]>
+Line 211  <ERROR, unrecognized token [@]>
+Line 213  <ERROR, unrecognized token [$]>
+Line 215  <ERROR, unrecognized token [`]>
+Line 222  <ERROR, unterminated multi-line comment [/*]>

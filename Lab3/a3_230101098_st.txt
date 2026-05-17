@@ -1,0 +1,17 @@
+Index    Identifier               FirstLine 
+-----    ------------------------ --------- 
+1        x                        34        
+2        myVar                    36        
+3        abc123                   38        
+4        FooBar                   40        
+5        Z                        42        
+6        a                        44        
+7        integer                  46        
+8        floatValue               47        
+9        charBuffer               48        
+10       returnCode               49        
+11       voidPtr                  50        
+12       ifFlag                   51        
+13       forLoop                  52        
+14       whileFlag                53        
+15       validToken               176       
